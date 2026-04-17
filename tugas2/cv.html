@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title>My Portfolio</title>
+</head>
+<!-- TUGAS AKHIR -->
+<body class="bg-gray-950 text-white">
+
+<!-- NAV -->
+<header class="fixed w-full bg-gray-950/80 backdrop-blur">
+  <nav class="container mx-auto flex justify-between items-center p-4">
+    <h1 class="font-bold text-xl">My Portfolio</h1>
+
+    <ul class="flex gap-6 text-sm">
+        <a href="index.html"
+   class="fixed bottom-6 left-6 bg-white text-black px-4 py-2 rounded-full shadow-lg hover:bg-gray-300">
+  ← Back
+</a>
+      <li><a href="#about" class="hover:text-gray-400">About</a></li>
+      <li><a href="#skills" class="hover:text-gray-400">Skills</a></li>
+      <li><a href="#cv" class="hover:text-gray-400">CV</a></li>
+      <li><a href="#contact" class="hover:text-gray-400">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="h-screen flex items-center justify-center text-center px-6">
+  <div>
+    <h1 class="text-5xl font-bold mb-4">Hi, I'm Pasha 👋</h1>
+    <p class="text-gray-400 mb-6">
+      Beginner Web Developer | Student | Learning UI/UX
+    </p>
+
+    <a href="#cv"
+       class="bg-white text-black px-6 py-3 rounded-xl font-bold hover:bg-gray-300">
+      View My CV
+    </a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-20 container mx-auto px-6">
+  <h2 class="text-3xl font-bold mb-6">About Me</h2>
+
+  <div class="grid md:grid-cols-2 gap-8 items-center">
+    <img src="IMG_1479.jpeg" class="rounded-2xl w-full object-cover"/>
+    <p class="text-gray-300 leading-relaxed text-xl text-center font-semibold from-neutral-500">
+    Saya merupakan mahasiswa yang sedang mempelajari pengembangan web dan desain UI sederhana. Saya memiliki ketertarikan pada dunia teknologi, khususnya dalam pembuatan website yang menarik, modern, dan responsif. Saat ini saya terus mengasah kemampuan dalam HTML, CSS, dan Tailwind CSS, serta berusaha membangun berbagai proyek kecil untuk menambah pengalaman dan memperdalam pemahaman di bidang web development.
+
+Selain itu, saya juga aktif dalam kegiatan organisasi di lingkungan kampus yang membantu saya mengembangkan kemampuan komunikasi, kerja sama tim, serta manajemen waktu. Melalui kombinasi pembelajaran akademik dan pengalaman organisasi, saya berusaha untuk terus berkembang menjadi pribadi yang lebih disiplin, adaptif, dan siap menghadapi tantangan di dunia teknologi.
+    </p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="py-20 bg-gray-900">
+  <div class="container mx-auto px-6">
+    <h2 class="text-3xl font-bold mb-10">Skills</h2>
+
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-gray-800 p-6 rounded-xl">HTML/CSS(Tailwind)</div>
+      <div class="bg-gray-800 p-6 rounded-xl">Public Speaking</div>
+      <div class="bg-gray-800 p-6 rounded-xl">Basic JavaScript</div>
+      <div class="bg-gray-800 p-6 rounded-xl">Microsoft Office</div>
+      <div class="bg-gray-800 p-6 rounded-xl">Problem Solving</div>
+      <div class="bg-gray-800 p-6 rounded-xl">Leadership</div>
+    </div>
+  </div>
+</section>
+
+<!-- CV SECTION (PREVIEW ASLI) -->
+<section id="cv" class="py-20 container mx-auto px-6">
+  <h2 class="text-3xl font-bold mb-6">My CV</h2>
+
+  <p class="text-gray-400 mb-6">
+    Berikut preview CV asli saya:
+  </p>
+
+  <!-- CV PREVIEW -->
+  <div class="bg-gray-900 p-4 rounded-xl">
+    
+    <iframe 
+      src="CV2.pdf"
+      class="w-full h-[600px] rounded-lg bg-white">
+    </iframe>
+
+  </div>
+
+  <!-- DOWNLOAD BUTTON -->
+  <div class="mt-6">
+    <a href="CV2.pdf" download
+       class="bg-white text-black px-6 py-3 rounded-xl font-bold hover:bg-gray-300">
+      Download CV
+    </a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-20 bg-gray-900">
+  <div class="container mx-auto px-6">
+    <h2 class="text-3xl font-bold mb-6">Contact</h2>
+
+    <p class="text-gray-400 mb-6">
+      Feel free to contact me via social media:
+    </p>
+
+    <div class="flex gap-6">
+       <p class="mb-5">
+
+            </p>
+           
+            <ul class="flex space-x-5">
+            <li><a href=""><i class="fa-brands fa-tiktok"></i>TIKTOK</a>
+
+            </li>
+             <li><a href="https://www.instagram.com/pshandikaa?igsh=em9mMngzZmhxcW53"><i class="fa-brands fa-square-instagram"></i>INSTAGRAM</a>
+
+            </li>
+             <li><a href="https://whatsapp.com/dl/"><i class="fa-brands fa-square-whatsapp"></i>WHATSAPP</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center py-6 text-gray-500">
+  © 2026 My Portfolio
+</footer>
+
+</body>
+</html>

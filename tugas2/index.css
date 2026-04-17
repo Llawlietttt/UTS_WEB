@@ -1,0 +1,139 @@
+    *, html {
+        margin: 0;
+        padding: 0;
+    }
+
+    .container {
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+        background-color: bisque;
+    }
+
+
+    /* NAVBAR */
+    .container-navbar {
+        background-color: brown;
+        width: 100%;
+    }
+
+    .ul-navbar {
+        display: flex;
+        height: 100px;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .li-navbar {
+        list-style-type: none;
+        padding: 20px;
+        margin: 5px;
+        color: aliceblue;
+        font-size: 30px;
+    }
+
+    .li-navbar:hover {
+        background-color: black;
+        transition: ease-in-out .5s;
+        transition-delay: .3s;
+        border-radius: 8px;
+    }
+
+    .a-navbar {
+        color: beige;
+        transition-delay: 2s;
+        text-decoration: none;
+        font-weight: 800;
+    }
+
+    /* CONTENT */
+    .container-content {
+        background-color: antiquewhite;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 80vh;
+
+    }
+
+    #biodata {
+        background-color: aqua;
+        width: 400px;
+        height: 400px;
+
+    }
+
+    .a-content {
+        background-color: brown;
+        width: 720px;
+        height: 480px;
+        color: black;
+        text-decoration: none;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        font-size: 30px;
+        align-items: center;
+        border-radius: 80px;
+        box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.75);
+        -webkit-box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.75);
+        -moz-box-shadow: 10px 10px 5px 0px rgba(0, 0, 0, 0.75);
+        font-weight: 500;
+    }
+
+    .img-content {
+        width: 50%;
+        height: 50%;
+        border-radius: 40px;
+
+
+    }
+
+    .video-player {
+        width: 50%;
+        max-width: 400px;
+        height: auto;
+    }
+
+    .container-footer {
+        background-color: brown;
+        padding: 20px;
+    }
+
+    /* ABOUT ME */
+    /* ABOUT ME NAVBAR */
+
+
+
+
+    /* ABOUTME CONTENT*/
+    .img-aboutme {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        padding: 40px;
+        flex: 1;
+
+    }
+
+    .pp-aboutme {
+        width: 300px;
+        height: auto;
+        border-radius: 20px;
+    }
+
+    .li-aboutme {
+        background-color: black;
+        color: aliceblue;
+        font-size: 20px;
+        padding: 10px;
+        margin: 10px 0;
+        list-style: none;
+    }
+
+    .ul-aboutme {
+        border: 3px solid red;
+    }
+
+
+    /* ABOUTME FOOTER */
